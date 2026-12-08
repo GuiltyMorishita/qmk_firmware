@@ -77,8 +77,8 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
 [_NAV_MOUSE] = LAYOUT_ergodox(
   // left hand
   KC_TRNS, KC_F1,   KC_F2,   KC_F3,   KC_F4,   KC_F5,   KC_TRNS,
-  KC_TRNS, KC_TRNS, KC_TRNS, KC_MS_U, KC_TRNS, KC_TRNS, KC_TRNS,
-  KC_TRNS, KC_TRNS, KC_MS_L, KC_MS_D, KC_MS_R, KC_TRNS,
+  KC_TRNS, KC_TRNS, KC_TRNS, MS_UP,   KC_TRNS, KC_TRNS, KC_TRNS,
+  KC_TRNS, KC_TRNS, MS_LEFT, MS_DOWN, MS_RGHT, KC_TRNS,
   KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS,
   TYPELESS_TRANSLATE, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS,
 
@@ -87,9 +87,9 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
                                       KC_TRNS, KC_TRNS, KC_TRNS,
                                                                   // right hand
                                                                   KC_TRNS,  KC_F6,   KC_F7,   KC_F8,   KC_F9,    KC_F10,  KC_F11,
-                                                                  KC_TRNS,  KC_TRNS, KC_BTN1, KC_BTN2, KC_BTN3,  KC_TRNS, KC_TRNS,
+                                                                  KC_TRNS,  KC_TRNS, MS_BTN1, MS_BTN2, MS_BTN3,  KC_TRNS, KC_TRNS,
                                                                             KC_LEFT, KC_DOWN, KC_UP,   KC_RIGHT, KC_TRNS, KC_TRNS,
-                                                                  KC_TRNS,  KC_WH_R, KC_WH_U, KC_WH_D, KC_WH_L,  KC_TRNS, KC_TRNS,
+                                                                  KC_TRNS,  MS_WHLR, MS_WHLU, MS_WHLD, MS_WHLL,  KC_TRNS, KC_TRNS,
                                                                                      KC_TRNS, KC_TRNS, KC_TRNS,  KC_TRNS, KC_TRNS,
 
                                                                   KC_TRNS, KC_TRNS,
@@ -119,7 +119,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
  */
 [_SYM_NUM] = LAYOUT_ergodox(
   // left hand
-  KC_TRNS, KC_F1,   KC_F2,   KC_F3,   KC_F4,   KC_F5,   RESET,
+  KC_TRNS, KC_F1,   KC_F2,   KC_F3,   KC_F4,   KC_F5,   QK_BOOT,
   KC_TRNS, KC_EXLM, KC_AT,   KC_LCBR, KC_RCBR, KC_PIPE, KC_TRNS,
   KC_TRNS, KC_HASH, KC_DLR,  KC_LPRN, KC_RPRN, KC_GRV,
   KC_TRNS, KC_PERC, KC_CIRC, KC_LBRC, KC_RBRC, KC_TILD, KC_TRNS,
