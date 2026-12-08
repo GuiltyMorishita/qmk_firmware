@@ -9,6 +9,7 @@ These resources are aimed at giving new members in the QMK community more unders
 ### Command Line resources
 
 * [Good General Tutorial on Command Line](https://www.codecademy.com/learn/learn-the-command-line)
+* [Interactive Terminal Course on Coddy](https://coddy.tech/landing/terminal)
 * [Must Know Linux Commands](https://www.guru99.com/must-know-linux-commands.html)<br>
 * [Some Basic Unix Commands](https://www.tjhsst.edu/~dhyatt/superap/unixcmd.html)
 
@@ -20,7 +21,6 @@ Not sure which text editor to use?
 Editors specifically made for code:
 * [Sublime Text](https://www.sublimetext.com/)
 * [VS Code](https://code.visualstudio.com/)
-* [Atom](https://atom.io/)
 
 ### Git resources
 
