@@ -20,7 +20,7 @@ The firmware is written to:
 /opt/homebrew/bin/teensy_loader_cli -mmcu=atmega32u4 -w -v .build/ergodox_ez_base_void-rift.hex
 ```
 
-When `Waiting for Teensy device...` appears, press the ErgoDox EZ reset button.
+When `Waiting for Teensy device...` appears, enter bootloader mode by pressing `MO(_SYM_NUM)` + top-inner left key (`QK_BOOT`), or press the physical ErgoDox EZ reset button.
 
 ## One-Time Setup
 
