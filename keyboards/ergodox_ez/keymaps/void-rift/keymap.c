@@ -53,7 +53,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
  * |--------+------+------+------+------+------|      |           |      |------+------+------+------+------+--------|
  * |        |MsAcl0|MsAcl1|MsAcl2|      |      |      |           |      |WhRght| WhUp |WhDown|WhLeft|      |        |
  * `--------+------+------+------+------+-------------'           `-------------+------+------+------+------+--------'
- *   |Trnsl |      |      |      |      |                                       | Mute | Vol- | Vol+ | Play |      |
+ *   |Trnsl |      |      |      |      |                                       |      | Vol- | Vol+ | Play |      |
  *   `----------------------------------'                                       `----------------------------------'
  *                                        ,-------------.       ,-------------.
  *                                        | End  |      |       |      |      |
@@ -68,7 +68,7 @@ const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
   KC_TRNS,            KC_TRNS, KC_TRNS, MS_UP,   KC_TRNS, KC_TRNS, KC_TRNS,     KC_TRNS, KC_TRNS, MS_BTN1, MS_BTN2, MS_BTN3,  KC_TRNS, KC_F12,
   KC_TRNS,            KC_TRNS, MS_LEFT, MS_DOWN, MS_RGHT, KC_TRNS,                       KC_LEFT, KC_DOWN, KC_UP,   KC_RIGHT, KC_TRNS, KC_TRNS,
   KC_TRNS,            MS_ACL0, MS_ACL1, MS_ACL2, KC_TRNS, KC_TRNS, KC_TRNS,     KC_TRNS, MS_WHLR, MS_WHLU, MS_WHLD, MS_WHLL,  KC_TRNS, KC_TRNS,
-  TYPELESS_TRANSLATE, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS,                                KC_MUTE, KC_VOLD, KC_VOLU, KC_MPLY,  KC_TRNS,
+  TYPELESS_TRANSLATE, KC_TRNS, KC_TRNS, KC_TRNS, KC_TRNS,                                KC_TRNS, KC_VOLD, KC_VOLU, KC_MPLY,  KC_TRNS,
                                                           KC_END,  KC_TRNS,     KC_TRNS, KC_TRNS,
                                                                    KC_TRNS,     KC_TRNS,
                                                  KC_TRNS, KC_TRNS, KC_TRNS,     KC_TRNS, KC_TRNS, KC_TRNS
